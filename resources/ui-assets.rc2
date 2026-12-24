@@ -1,0 +1,11 @@
+// iPlug2's Windows loader matches these quoted names against LoadFont and
+// LoadBitmap requests. The compiler searches the project's font and image dirs.
+"Roboto-Regular.ttf"      TTF "Roboto-Regular.ttf"
+"PatrickHand-Regular.ttf" TTF "PatrickHand-Regular.ttf"
+"SpaceMono-Regular.ttf"   TTF "SpaceMono-Regular.ttf"
+"SoSorryZh-Regular.ttf"   TTF "SoSorryZh-Regular.ttf"
+
+"paper.png"    PNG "paper.png"
+"paper@2x.png" PNG "paper@2x.png"
+"grain.png"    PNG "grain.png"
+"grain@2x.png" PNG "grain@2x.png"

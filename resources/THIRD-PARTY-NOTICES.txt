@@ -1,0 +1,33 @@
+SoSorry includes the following third-party components.
+
+iPlug2 and WDL use a zlib-style license, reproduced in iPlug2.txt.
+The VST3 SDK, CLAP SDK and CLAP Helpers notices are included separately.
+
+NanoVG and NanoSVG use the zlib license.
+Copyright (c) 2013 Mikko Mononen.
+This software is provided 'as-is', without any express or implied warranty.
+In no event will the authors be held liable for any damages arising from the
+use of this software. Permission is granted to anyone to use this software
+for any purpose, including commercial applications, and to alter it and
+redistribute it freely, subject to the following restrictions.
+1. The origin of this software must not be misrepresented. You must not
+   claim that you wrote the original software.
+2. Altered source versions must be plainly marked as such and must not be
+   misrepresented as being the original software.
+3. This notice may not be removed or altered from any source distribution.
+
+dr_wav and stb are available under the public-domain dedication or MIT-0
+license in their respective source headers.
+
+Roboto is distributed under the Apache License 2.0 in LICENSE-Roboto.txt.
+Patrick Hand, Space Mono and the renamed SoSorry Zh subset of LXGW WenKai
+are distributed under the SIL Open Font License 1.1 in the accompanying
+OFL files.
+
+The built-in audio tag was supplied by the project owner.
+The eight Windows meme library clips (Bonk, Fart, Wet Fart, Steel Tube,
+Bruh, Aughhh, Oof and Slap Oh!) were supplied by the project owner,
+who confirmed redistribution with SoSorry. They were sourced from the
+DOGEDA - Goofy Ahh Collection [Arione add] in the owner's sample library.
+These audio clips are separate from the project's MIT-licensed code.
+The paper and grain textures were generated for this project.
