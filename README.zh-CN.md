@@ -2,27 +2,19 @@
 
 **又一个 AI 写的音频插件。**
 
-[English](README.md) · [试听 15 秒](docs/sosorry-preview.mp3?raw=true) · [下载 Windows x64 版](https://github.com/shush-audio/sosorry-random-interrupter/releases)
+[English](README.md) · [看演示](#看它怎么插嘴) · [下载 Windows x64 版](https://github.com/shush-audio/sosorry-random-interrupter/releases)
 
 混音总觉得少了点什么。原来是副歌唱到一半，突然有人提醒你购买伴奏。
 
 SoSorry 会往音轨里塞进噪声、黑胶爆点、几颗跑来串门的音符，还有你自己的采样。你决定它什么时候插嘴、能用哪些声音，机器人负责道歉。嫌它话多，可以把道歉关掉。
 
-![SoSorry 中文界面，包含机器人、四种声源和事件时间线](docs/sosorry-windows-zh.png)
+## 看它怎么插嘴
 
-## 听听它干了什么
-
-[▶ 同一段节拍，连放三遍 · MP3，15 秒](docs/sosorry-preview.mp3?raw=true)
-
-| 时间 | 听点 |
-| --- | --- |
-| 0:00 | 96 BPM 的两小节原声。机器人暂时还没帮忙。 |
-| 0:05 | **Pocket Signals** 加入有音高的短脉冲，左右声道里还夹着细碎的爆点。 |
-| 0:10 | **Many Small Apologies** 让四种声源一起上场。留意被切碎的那句人声。 |
-
-三段用的是同一个循环。后两段由 Windows 版 VST3 实际渲染，试听时已把三段响度调到接近。
+https://github.com/user-attachments/assets/4905bff8-f398-4687-b43b-e1810a9fe899
 
 ## 第一次打开，可以这样玩
+
+![SoSorry 中文界面，包含机器人、四种声源和事件时间线](docs/sosorry-windows-zh.png)
 
 1. 在音轨上插入 **SoSorry** 的 VST3 或 CLAP 版本，也可以直接打开独立版。先调低监听音量，输入静音时它也会自己出声。
 2. 想让它踩着拍子插嘴就选「同步」，想让它隔一阵来一下就选「自由」。选「泊松」会时疏时密，底部时间线会记下最近 8 秒的动静。

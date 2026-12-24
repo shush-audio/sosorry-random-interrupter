@@ -2,27 +2,19 @@
 
 **Yet another AI-built audio plugin.**
 
-[简体中文](README.zh-CN.md) · [Listen to the 15-second demo](docs/sosorry-preview.mp3?raw=true) · [Download for Windows x64](https://github.com/shush-audio/sosorry-random-interrupter/releases)
+[简体中文](README.zh-CN.md) · [Watch the demo](#watch-the-robot-at-work) · [Download for Windows x64](https://github.com/shush-audio/sosorry-random-interrupter/releases)
 
 Your mix was missing something. Turns out it was a robot interrupting the chorus to say “purchase your tracks today.”
 
 SoSorry drops noise, vinyl crackles, stray notes and samples into your audio. Tell it when to interrupt, give it a few sounds to choose from, then watch it apologize. You can mute the apologies.
 
-![SoSorry in English with the robot, four sound sources and event timeline](docs/sosorry-windows-en.png)
+## Watch the robot at work
 
-## Hear what went wrong
-
-[▶ Same beat, three takes · MP3, 15 seconds](docs/sosorry-preview.mp3?raw=true)
-
-| Time | What you hear |
-| --- | --- |
-| 0:00 | Two bars at 96 BPM. The robot has yet to contribute. |
-| 0:05 | **Pocket Signals** scatters pitched pulses and little clicks across the stereo field. |
-| 0:10 | **Many Small Apologies** brings in all four sources. Listen for the chopped-up voice tag. |
-
-We ran the same loop through the Windows VST3 and matched the playback levels for comparison.
+https://github.com/user-attachments/assets/4905bff8-f398-4687-b43b-e1810a9fe899
 
 ## Give it a chance to misbehave
+
+![SoSorry in English with the robot, four sound sources and event timeline](docs/sosorry-windows-en.png)
 
 1. Load **SoSorry** as a VST3 or CLAP effect on a track. The standalone app works too. Start with your speakers turned down. SoSorry can make sounds even when the input is silent.
 2. Pick **Sync** for interruptions on the beat, **Free** for random intervals, or **Poisson** for unpredictable bursts. The timeline shows the last eight seconds.
