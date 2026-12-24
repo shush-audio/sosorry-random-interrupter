@@ -4,7 +4,7 @@
 
 ![SoSorry on Windows](docs/sosorry-windows.png)
 
-[Windows x64 downloads and release notes](https://github.com/shush-audio/sosorry/releases)
+[Windows x64 downloads and release notes](https://github.com/shush-audio/sosorry-random-interrupter/releases)
 
 A playful generator plug-in: it sprinkles **noise bursts, vinyl crackles and one-shot
 samples** into your signal at random times — freely, on the beat grid, or as a Poisson

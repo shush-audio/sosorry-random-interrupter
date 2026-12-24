@@ -6,7 +6,7 @@
 #define PLUG_VERSION_WIN 1,1,1,0
 #define PLUG_UNIQUE_ID 'SoSy'
 #define PLUG_MFR_ID 'Ssry'
-#define PLUG_URL_STR "https://github.com/shush-audio/sosorry"
+#define PLUG_URL_STR "https://github.com/shush-audio/sosorry-random-interrupter"
 #define PLUG_EMAIL_STR "hello@sosorry.audio"
 #define PLUG_COPYRIGHT_STR "Copyright 2026 Skey and SoSorry contributors"
 #define PLUG_CLASS_NAME SoSorry
